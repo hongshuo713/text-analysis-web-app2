@@ -1,0 +1,8 @@
+# 核心依赖（版本经过验证，适配Streamlit Cloud的Linux环境）
+streamlit==1.35.0          # 避免用最新版（如1.36+可能有兼容问题）
+requests==2.31.0           # 爬取URL的核心库，稳定版本
+beautifulsoup4==4.12.3     # HTML解析，适配所有Python版本
+jieba==0.42.1              # 中文分词，最新稳定版
+pyecharts==2.0.5           # 可视化，兼容streamlit-echarts
+pandas==2.1.4              # 数据处理，避免2.2+的依赖冲突
+streamlit-echarts==0.4.0   # Streamlit集成pyecharts的适配库
